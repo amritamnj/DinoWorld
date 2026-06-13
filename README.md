@@ -5,10 +5,6 @@ A 25-metre animal walked where the bus stop is now — and we paved over it and 
 
 Every city on Earth sits on an older one. Long before the harbour bridges and the flat whites, Sydney belonged to *Australotitan* — a creature so heavy the ground moved when it did. London had *Megalosaurus*. Montana had *T-Rex*. We didn't just lose them; we poured car parks over them. DinoWorld digs them back up. Not in a museum, not behind glass — walking down your actual street, at actual scale, on the actual map, in the world they actually lived in.
 
-![DinoWorld — Australotitan walking past Sydney Harbour Bridge](./docs/hero.png)
-
-*Australotitan cooperensis, ~25 m long, back where it belongs — Sydney Harbour, present day.*
-
 ## What you can do
 
 Stand next to an Australotitan in Sydney and watch it out-height the building beside it. Catch a pack of Velociraptors sprinting across the Gobi at 3am under a real star field — the day/night cycle runs whether you're watching or not. Tap any dinosaur and read what made it genuinely *weird*: not a textbook paragraph, four sharp facts about an animal that really existed. Pull back to the globe and see which species ruled which continent. Then press a button and hear what a 67,000 kg animal might have sounded like — synthesised straight from its body mass, because nobody alive has ever heard one and we're not going to pretend otherwise.
