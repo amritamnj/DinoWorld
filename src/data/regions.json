@@ -1,0 +1,184 @@
+[
+  {
+    "id": "australia",
+    "displayName": "Australia",
+    "era": "Cretaceous",
+    "biome": "savanna",
+    "bounds": [
+      [112, -9],
+      [154, -9],
+      [154, -44],
+      [112, -44],
+      [112, -9]
+    ],
+    "speciesIds": [
+      "australotitan-cooperensis",
+      "diamantinasaurus-matildae",
+      "savannasaurus-elliottorum",
+      "muttaburrasaurus-langdoni",
+      "australovenator-wintonensis",
+      "kunbarrasaurus-ieversi",
+      "weewarrasaurus-pobeni",
+      "diluvicursor-pickeringi",
+      "leaellynasaura-amicagraphica",
+      "qantassaurus-intrepidus"
+    ],
+    "ambientColor": "#c2884e"
+  },
+  {
+    "id": "north_america_west",
+    "displayName": "North America (West)",
+    "era": "Jurassic–Cretaceous",
+    "biome": "floodplain",
+    "bounds": [
+      [-125, 55],
+      [-95, 55],
+      [-95, 28],
+      [-125, 28],
+      [-125, 55]
+    ],
+    "speciesIds": [
+      "tyrannosaurus-rex",
+      "triceratops-horridus",
+      "brachiosaurus-altithorax",
+      "stegosaurus-stenops",
+      "ankylosaurus-magniventris",
+      "velociraptor-mongoliensis-naw",
+      "diplodocus-carnegii",
+      "allosaurus-fragilis",
+      "parasaurolophus-walkeri",
+      "pachycephalosaurus-wyomingensis"
+    ],
+    "ambientColor": "#b6a36e"
+  },
+  {
+    "id": "mongolia_asia",
+    "displayName": "Mongolia & Central Asia",
+    "era": "Late Cretaceous",
+    "biome": "desert",
+    "bounds": [
+      [85, 53],
+      [124, 53],
+      [124, 28],
+      [85, 28],
+      [85, 53]
+    ],
+    "speciesIds": [
+      "velociraptor-mongoliensis",
+      "protoceratops-andrewsi",
+      "tarbosaurus-bataar",
+      "oviraptor-philoceratops",
+      "therizinosaurus-cheloniformis",
+      "saurolophus-angustirostris",
+      "gallimimus-bullatus",
+      "shantungosaurus-giganteus",
+      "mamenchisaurus-constructus",
+      "psittacosaurus-mongoliensis"
+    ],
+    "ambientColor": "#d8b97a"
+  },
+  {
+    "id": "south_america",
+    "displayName": "South America",
+    "era": "Cretaceous",
+    "biome": "floodplain",
+    "bounds": [
+      [-82, 13],
+      [-34, 13],
+      [-34, -55],
+      [-82, -55],
+      [-82, 13]
+    ],
+    "speciesIds": [
+      "argentinosaurus-huinculensis",
+      "giganotosaurus-carolinii",
+      "carnotaurus-sastrei",
+      "saltasaurus-loricatus",
+      "abelisaurus-comahuensis",
+      "amargasaurus-cazaui",
+      "mapusaurus-roseae",
+      "patagotitan-mayorum",
+      "iguanodon-bernissartensis-sa",
+      "irritator-challengeri"
+    ],
+    "ambientColor": "#9bb06a"
+  },
+  {
+    "id": "africa",
+    "displayName": "Africa",
+    "era": "Cretaceous",
+    "biome": "desert",
+    "bounds": [
+      [-18, 37],
+      [52, 37],
+      [52, -15],
+      [-18, -15],
+      [-18, 37]
+    ],
+    "speciesIds": [
+      "spinosaurus-aegyptiacus",
+      "carcharodontosaurus-saharicus",
+      "suchomimus-tenerensis",
+      "nigersaurus-taqueti",
+      "ouranosaurus-nigeriensis",
+      "afrovenator-abakensis",
+      "paralititan-stromeri",
+      "rugops-primus",
+      "aegyptosaurus-baharijensis",
+      "jobaria-tiguidensis"
+    ],
+    "ambientColor": "#d9a566"
+  },
+  {
+    "id": "europe",
+    "displayName": "Europe",
+    "era": "Jurassic–Cretaceous",
+    "biome": "forest",
+    "bounds": [
+      [-11, 61],
+      [30, 61],
+      [30, 40],
+      [-11, 40],
+      [-11, 61]
+    ],
+    "speciesIds": [
+      "iguanodon-bernissartensis",
+      "baryonyx-walkeri",
+      "plateosaurus-engelhardti",
+      "europasaurus-holgeri",
+      "hypsilophodon-foxii",
+      "megalosaurus-bucklandii",
+      "cetiosaurus-oxoniensis",
+      "camptosaurus-dispar",
+      "neovenator-salerii",
+      "valdosaurus-canaliculatus"
+    ],
+    "ambientColor": "#6f8f5a"
+  },
+  {
+    "id": "asia_india",
+    "displayName": "India",
+    "era": "Late Cretaceous",
+    "biome": "floodplain",
+    "bounds": [
+      [68, 30],
+      [90, 30],
+      [90, 6],
+      [68, 6],
+      [68, 30]
+    ],
+    "speciesIds": [
+      "rajasaurus-narmadensis",
+      "isisaurus-colberti",
+      "lametasaurus-indicus",
+      "jainosaurus-septentrionalis",
+      "titanosaurus-indicus",
+      "kotasaurus-yamanpalliensis",
+      "barapasaurus-tagorei",
+      "dravidosaurus-blanfordi",
+      "compsosuchus-solus",
+      "indosaurus-matleyi"
+    ],
+    "ambientColor": "#c2a15a"
+  }
+]
